@@ -1,0 +1,446 @@
+/* Navbar Responsive */
+
+@media (max-width: 1024px) {
+
+    /* Tablet */
+    .logo-text .tagline,
+    .logo-text h2 {
+        font-size: 15px;
+    }
+
+    .menu {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    /* Mobile */
+    .logo-text .tagline,
+    .logo-text h2 {
+        font-size: 10px;
+    }
+
+    .menu {
+        display: none;
+    }
+
+    .burger {
+        display: block;
+    }
+
+    .call-btn {
+        display: none;
+        /* Hide call button in small screens */
+    }
+}
+
+/* Arrow Responsive */
+@media (max-width: 1024px) {
+    .arrow {
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+    }
+
+    .arrow.left {
+        left: 15px;
+    }
+
+    .arrow.right {
+        right: 15px;
+    }
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+    .arrow {
+        width: 32px;
+        height: 32px;
+        font-size: 18px;
+    }
+
+    .arrow.left {
+        left: 10px;
+    }
+
+    .arrow.right {
+        right: 5px;
+    }
+}
+
+/* HERO-2 content */
+/* Responsive for mobile */
+@media (max-width: 768px) {
+    .hero-2-layout {
+        flex-direction: column;
+        text-align: start;
+        font-size: 15px;
+    }
+
+    .hero-2-image img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+/* SERVICE PAGE */
+/* Tablets (≤ 1024px) */
+@media (max-width: 1024px) {
+  .services-grid-page {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .services-section-1 h1 {
+    font-size: 2rem;
+  }
+}
+
+/* Mobiles (≤ 768px) */
+@media (max-width: 768px) {
+  .services-grid-page {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card-page img {
+    height: 200px;
+    width: 200px;
+  }
+
+  .service-content-page h3 {
+    font-size: 1.1rem;
+  }
+
+  .service-content-page p {
+    font-size: 0.9rem;
+  }
+}
+
+/* Small Phones (≤ 480px) */
+@media (max-width: 480px) {
+  .services-section-1 {
+    padding: 40px 15px;
+  }
+
+  .services-section-1 h1 {
+    font-size: 1.6rem;
+  }
+
+  .service-card-page img {
+    height: 180px;
+  }
+
+  .service-content-page {
+    padding: 12px;
+  }
+}
+
+/* ABOUT PAGE */
+/* Tablet View */
+@media (max-width: 1024px) {
+  .about-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  .about-img img {
+    max-width: 100%;
+  }
+  .navbar .menu {
+    display: none;
+  }
+  .burger {
+    display: block;
+  }
+}
+
+/* Mobile View */
+@media (max-width: 600px) {
+  .about-section {
+    padding: 40px 15px;
+  }
+  .about-content h2 {
+    font-size: 1.5rem;
+  }
+  .about-text p {
+    font-size: 14px;
+  }
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .call-btn {
+    display: none; /* Hide call btn for smaller screens */
+  }
+}
+
+/* Service section responsive headings */
+@media (max-width: 768px) {
+    .services-section h1 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .services-section {
+        padding: 50px 15px;
+    }
+
+    .services-section h1 {
+        font-size: 1.6rem;
+    }
+}
+
+/* Why choose us Responsive */
+@media (max-width: 768px) {
+    .split-container {
+        flex-direction: column;
+    }
+
+    .right-half {
+        padding: 30px 20px;
+        text-align: start;
+    }
+
+    .right-half h1 {
+        font-size: 28px;
+    }
+}
+/* ========== STATE ICON PAGE RESPONSIVE =========
+
+/* Stats Icon Responsive */
+@media (max-width: 1024px) {
+    .stat-box {
+        flex: 1 1 45%;
+        /* 2 per row */
+        max-width: 45%;
+    }
+}
+
+@media (max-width: 768px) {
+    .stats-container {
+        flex-direction: column;
+        align-items: center;
+        height: auto !important;
+    }
+
+    .stat-box {
+        max-width: 90%;
+        margin-bottom: 30px;
+    }
+
+    .outline {
+        display: none;
+        /* hide vertical lines on mobile */
+    }
+
+    .stats-section {
+        padding-bottom: 40px;
+        z-index: 1;
+        position: relative;
+    }
+}
+
+/* Mobile View */
+@media (max-width: 768px) {
+    .stat-box {
+        flex: 1 1 100%;
+        /* 1 per row */
+        max-width: 100%;
+    }
+}
+
+/* Feature Responsive */
+@media (max-width: 1200px) {
+    .features-container {
+        grid-template-columns: repeat(3, 1fr);
+        /* 3 boxes */
+    }
+}
+
+/* Tablets */
+@media (max-width: 900px) {
+    .features-container {
+        grid-template-columns: repeat(2, 1fr);
+        /* 2 boxes */
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .features-container {
+        grid-template-columns: 1fr;
+        /* stack all in one column */
+    }
+
+    .feature-box {
+        padding: 20px 15px;
+    }
+
+    .icon-placeholder {
+        width: 70px;
+        height: 70px;
+    }
+
+    .icon-placeholder img {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+/* Form section Responsive */
+/* Responsive */
+@media (max-width: 480px) {
+  .form-section {
+    padding: 15px;
+  }
+  .form-section h2 {
+    font-size: 1.2rem;
+  }
+  button[type="submit"] {
+    font-size: 14px;
+  }
+}
+
+/* Menu burger Responsive */
+@media (max-width: 800px) {
+    .burger {
+        display: block;
+        color: #ffffff;
+        margin-left: auto;
+    }
+
+    .menu {
+        display: none;
+        position: absolute;
+        top: 64px;
+        right: 0;
+        background: #fff;
+        padding: 16px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        flex-direction: column;
+        gap: 12px;
+        z-index: 100;
+    }
+
+    .menu.show {
+        display: flex;
+    }
+}
+
+@media (max-width: 768px) {
+    .arrow.right {
+        right: 14px;
+    }
+
+    .arrow.left {
+        left: 14px;
+    }
+
+    .arrow {
+        width: 38px;
+        height: 38px;
+        font-size: 18px;
+    }
+}
+
+
+/* contact Responsive Design */
+/* Tablet View (768px - 1024px) */
+/* Tablet (768px – 1023px) */
+@media (max-width: 1023px) and (min-width: 768px) {
+  .contact-wrapper {
+    flex-direction: row;
+  }
+  .contact-details,
+  .map {
+    height: auto;
+  }
+}
+
+/* Mobile (<768px) */
+@media (max-width: 767px) {
+  .contact-wrapper {
+    flex-direction: column;
+    padding: 15px;
+  }
+  .contact-details,
+  .map {
+    width: 100%;
+    height: auto;
+  }
+  .contact-details {
+    margin-bottom: 0px;
+  }
+}
+/* Footer Responsive */
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .footer {
+        text-align: start;
+    }
+
+    .qr-code img {
+        margin-top: 10px;
+    }
+}
+
+/* SERVICES PAGE */
+
+/* --- Responsive --- */
+@media (max-width: 1024px) {
+    .services-grid-page {
+        grid-template-columns: repeat(2, 1fr); /* 2 boxes per row on tablets */
+    }
+}
+
+@media (max-width: 768px) {
+    .services-grid-page {
+        grid-template-columns: 1fr; /* 1 box per row on mobile */
+    }
+    .service-card-page img {
+        height: 150px;
+    }
+}
+
+/* ========== GALLERY RESPONSIVE ========== */
+
+/* Tablet (≤1024px) */
+@media (max-width: 1024px) {
+  .menu {
+    gap: 15px;
+  }
+  .gallery-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile (≤768px) */
+@media (max-width: 768px) {
+  .menu {
+    display: none;
+    flex-direction: column;
+    gap: 15px;
+    background: #001f3f;
+    width: 100%;
+    padding: 15px;
+  }
+  .menu.active {
+    display: flex;
+  }
+  .burger {
+    display: block;
+  }
+  .gallery-container {
+    grid-template-columns: 1fr;
+  }
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: start;
+  }
+  .call-btn {
+    display: none;
+  }
+}

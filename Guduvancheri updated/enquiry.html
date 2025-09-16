@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guduvancheri Pack Home Services</title>
+
+        <!-- files -->
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="responsive.css">
+        <!-- <link rel="stylesheet" href="script.js"> -->
+
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+        <link href="https://previews.123rf.com/images/putracetol/putracetol1805/putracetol180506624/101827680-delivery-point-logo-icon-design.jpg"
+                rel="icon" type="image/png" />
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+        <!-- Google font -->
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        <style>
+                /* General */
+body {
+  margin: 0;
+  font-family: 'Open Sans', sans-serif;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* Section Title */
+.enquiry {
+        height: auto;
+  text-align: center;
+  padding: 30px 15px;
+}
+.enquiry h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #001f3f;
+}
+/* Form Section */
+.form-section {
+  max-width: 600px;
+  width: 90%;
+  height: 100%;
+  margin: 30px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.form-section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.4rem;
+  color: #444;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.3s;
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #ff6a00;
+}
+
+/* Button */
+button[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  background: #001f3f;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+button[type="submit"]:hover {
+  background: #777777;
+  color:black
+}
+
+/* Success Message */
+.success {
+  text-align: center;
+  font-size: 14px;
+  color: green;
+  margin-top: 15px;
+}
+.enquiry-line{
+    width: 80px;
+  height: 4px;
+  justify-content: start;
+  margin: 15px auto 25px;
+  border-radius: 50px;
+  background: linear-gradient(to right, #000000, #888887,transparent);     
+
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .form-section {
+    padding: 15px;
+  }
+  .form-section h2 {
+    font-size: 1.2rem;
+  }
+  button[type="submit"] {
+    font-size: 14px;
+  }
+}
+
+        </style>
+
+</head>
+<body>
+         <!-- NAVBAR -->
+        <header class="navbar">
+                <div class="logo">
+                        <img alt="logo"
+                                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGsiZyW-rCRKkK4ejpXEGAj78urgg-mFE4Og&amp;s" />
+                        <div class="logo-text">
+                                <h2>GUDUVANCHERI PACK</h2>
+                                <div class="tagline">HOME MOVERE-LOC SERVICE</div>
+                        </div>
+                </div>
+                <nav aria-label="Main menu" class="menu">
+                        <a href="index.html">Home</a>
+                        <a href="about.html">About Us</a>
+                        <a href="service.html">Our Services</a>
+                        <a href="gallery.html">Gallery</a>
+                        <a href="enquiry.html">Enquiry</a>
+                        <a href="contact.html">Contact Us</a>
+                        
+                </nav>
+                <button aria-label="Menu" class="burger" id="menuToggle">☰</button>
+                <a class="call-btn" href="tel:+918939168367">+91 8939168367</a>
+        </header>
+    <section class="">
+        <div class="enquiry">
+                <h1>Enquiry</h1>
+
+        <div class="enquiry-line"></div>
+        </div>
+
+        <div class="form-section">
+                <h2>Send Us a Message</h2>
+                
+                <form id="customerForm">
+                        <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input id="name" name="name" placeholder="Enter your full name" required=""
+                                        type="text" />
+                        </div>
+                        <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input id="email" name="email" placeholder="Enter your email" required=""
+                                        type="email" />
+                        </div>
+                        <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input id="phone" name="phone" placeholder="Enter your phone number" required=""
+                                        type="tel" />
+                        </div>
+                        <div class="form-group">
+                                <label for="service">Service Required</label>
+                                <select id="service" name="service" required="">
+                                        <option value="">-- Select Service --</option>
+                                        <option value="local">Local Shifting</option>
+                                        <option value="outstation">Outstation Shifting</option>
+                                        <option value="office">Office Relocation</option>
+                                        <option value="packing">Packing &amp; Unpacking</option>
+                                </select>
+                        </div>
+                        <div class="form-group">
+                                <label for="message">Additional Details</label>
+                                <textarea id="message" name="message" placeholder="Write your details..."
+                                        rows="4"></textarea>
+                        </div>
+                        <button type="submit">Submit</button>
+                </form>
+                </div>
+                <p class="success" id="successMsg" style="display:none;">✅ Thank you! Your form has been submitted successfully.</p>
+        </section>
+    
+     <footer class="footer" id="contact">
+                <div class="footer-container">
+                        <!-- Useful Links -->
+                        <div class="footer-column useful-links">
+                                <h4>Useful Links</h4>
+                                <ul>
+                                        <li><a href="#">Privacy Policy</a></li>
+                                        <li><a href="#">Terms &amp; Conditions</a></li>
+                                        <li><a href="#">Support</a></li>
+                                </ul>
+                        </div>
+                         <!-- Services -->
+                        <div class="footer-column services">
+                                <h4>Services</h4>
+                                <ul>
+                                        <li><a href="#home">Home</a></li>
+                                        <li><a href="about.html">About</a></li>
+                                        <li><a href="#service">Our Services</a></li>
+                                        <li><a href="#gallery.html">Gallery</a></li>
+                                        <li><a href="enquiry.html">Enquiry</a></li>
+                                        <li><a href="contact.html">Contact Us</a></li>
+                                </ul>
+                        </div>
+                        
+                        <!-- QR Code -->
+                        <div class="footer-column qr-code">
+                                <h4>View to Connect</h4>
+                                <img alt="" src="Images/qrcode.webp" />
+                        </div>
+                        <!-- Contact Info -->
+                        <div class="footer-column contact-info">
+                                <h4>Contact Info</h4>
+                               <p><i class="fas fa-home"></i> Guduvancheri PACK Home MoveRe-Loc Services</p>
+                                <p><i class="fas fa-map-marker-alt"></i> N0.235, Narayanapuram, Nandhivaram, Guduvancheri-603202</p>
+                                <p><i class="fas fa-envelope"></i> info@packreloc.com</p>
+                                <p><i class="fas fa-phone"></i> +91 8939168367</p>
+
+                                </div>
+                </div>
+                <div class="footer-copyright">
+                        <p>© 2025 Guduvancheri Pack Home MoveRe-Loc Service. <span style="color:#ff6a00;;">Designed by AmsonWebz.</span> </p>
+                </div>
+        </footer>
+        <script src="script.js"></script>
+</body>
+</html>
